@@ -27,4 +27,4 @@ Run each script from its own folder. Some download a dataset or pretrained weigh
 
 [Image credits](credits.md)
 
-**Authors:** Claudia Agromayor and Daniel Aguilera
+**Author:** Claudia Agromayor
